@@ -6,6 +6,8 @@ Add your site in two minutes. If it passes the automatic check, the pull request
 
 A live website whose page registers WebMCP tools **when it loads**, either with `document.modelContext.registerTool()` (or `provideContext()`), or with a `toolname` attribute on a form. Demos, playgrounds and open-source sites are welcome too, in their own section.
 
+Not listed: pages that lead into paid random draws, gambling or token sales, and the same project sent to many lists at once.
+
 ## How the check works
 
 1. A browser opens the URL you submit, with a small shim for `document.modelContext` installed before any page script runs.

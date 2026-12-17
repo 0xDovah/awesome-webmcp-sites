@@ -5,6 +5,10 @@ export const MANUAL_CHECKS = {
     reason: 'Starts its 3D renderer, and then registers its tools, only with a hardware WebGPU adapter.',
     confirmed: '2026-12-07',
   },
+  'https://webmcp-checker.com/': {
+    reason: 'Answers headless Chromium with HTTP 403; in a normal browser the page registers its tools on load.',
+    confirmed: '2026-12-16',
+  },
   'https://yubhub.co/': {
     reason: 'Cloudflare answers GitHub-hosted runners with HTTP 403; from another network the page registers 10 tools on load.',
     confirmed: '2026-12-09',
